@@ -234,7 +234,7 @@ async function copiarSenha() {
   try {
     if (navigator.clipboard?.writeText && window.isSecureContext) {
       await navigator.clipboard.writeText(passwordOutput.value);
-      copyStatus.textContent = "Senha copiada. Guarde-a em um local seguro.";
+      copyStatus.textContent = "Senha copiada para a área de transferência";
       return;
     }
 
@@ -249,7 +249,7 @@ async function copiarSenha() {
       togglePassword.textContent = "Mostrar";
       togglePassword.setAttribute("aria-pressed", "false");
       passwordOutput.setSelectionRange(0, 0);
-      copyStatus.textContent = "Senha copiada. Guarde-a em um local seguro.";
+      copyStatus.textContent = "Senha copiada para a área de transferência";
     } else {
       copyStatus.textContent = "A senha está selecionada. Copie pelo menu do navegador.";
     }

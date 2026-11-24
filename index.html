@@ -11,6 +11,7 @@
     <title>Gerador de Senhas Vétus</title>
     <link rel="icon" href="logo-vetus.webp" type="image/webp" />
     <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/social-footer.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -161,18 +162,23 @@
                   Mostrar
                 </button>
               </div>
-              <div class="password-box">
-                <input
-                  id="password-output"
-                  type="password"
-                  readonly
-                  autocomplete="off"
-                  autocapitalize="off"
-                  spellcheck="false"
-                  aria-describedby="copy-status"
-                  placeholder="Sua senha aparecerá aqui"
-                />
-                <span class="password-length" id="result-length"></span>
+              <div class="password-result-row">
+                <div class="password-box">
+                  <input
+                    id="password-output"
+                    type="password"
+                    readonly
+                    autocomplete="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                    aria-describedby="copy-status"
+                    placeholder="Sua senha aparecerá aqui"
+                  />
+                  <span class="password-length" id="result-length"></span>
+                </div>
+                <button id="copy-button" class="button button-primary copy-button" type="button" disabled>
+                  Copiar senha
+                </button>
               </div>
 
               <div class="strength-row">
@@ -197,9 +203,6 @@
               </p>
 
               <div class="result-actions">
-                <button id="copy-button" class="button button-primary" type="button" disabled>
-                  Copiar senha
-                </button>
                 <button id="regenerate-button" class="button button-secondary" type="button" disabled>
                   Gerar outra
                 </button>
@@ -222,18 +225,32 @@
           <div>
             <h2 id="guidance-title">Uma dica Vétus</h2>
             <p>
-              Depois de gerar a senha, altere-a no próprio serviço e guarde a nova
-              senha em um gerenciador confiável. Não a envie pelo mesmo canal usado
-              para compartilhar o acesso.
+              Guarde sua senha em local seguro ou na sua Ficha Digital Vétus. Não use a mesma senha em contas diferentes.
             </p>
           </div>
         </aside>
       </main>
-
-      <footer class="site-footer">
-        <span>Vétus Gestão de Acesso</span>
-        <span>Segurança digital com orientação simples</span>
-      </footer>
     </div>
+    <footer class="vetus-site-footer">
+      <div class="vetus-site-footer__inner">
+        <div class="vetus-footer-layout">
+          <section class="vetus-footer-contact" aria-labelledby="footer-contact-title">
+            <h2 id="footer-contact-title">Quer saber mais?</h2>
+            <p>Falar conosco no WhatsApp.</p>
+            <a class="vetus-footer-whatsapp" href="https://wa.me/5534998242733" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5Z"/><path d="M8.5 8.5c.6 2.4 2.2 4 4.7 4.8l1.2-1.1 2 .9c.3.1.4.4.3.7-.3.9-1 1.4-2 1.4-3.7-.2-7.2-3.7-7.4-7.4 0-1 .5-1.7 1.4-2 .3-.1.6 0 .7.3l.9 2-1.8.4Z"/></svg>
+              <span>Falar conosco no WhatsApp</span>
+            </a>
+          </section>
+          <section class="vetus-footer-social" aria-labelledby="footer-social-title">
+            <h2 id="footer-social-title">Redes sociais</h2>
+            <nav class="vetus-social-links" aria-label="Instagram da Vétus e do Wender"><a href="https://www.instagram.com/vetusacessodigital/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Vétus, @vetusacessodigital"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.5" r="0.8"/></svg><span class="vetus-social-copy"><strong>Instagram Vétus</strong><small>@vetusacessodigital</small></span></a><a href="https://www.instagram.com/wender_messias2/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Wender, @wender_messias2"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.6" cy="6.5" r="0.8"/></svg><span class="vetus-social-copy"><strong>Instagram Wender</strong><small>@wender_messias2</small></span></a></nav>
+          </section>
+        </div>
+        <nav class="vetus-footer-nav" aria-label="Links do site"><a href="../Vetus-Gestao-de-Acesso/index.html">Início</a><a href="../Vetus-Gestao-de-Acesso/planos.html">Planos</a><a href="../Vetus-Gestao-de-Acesso/informações/index.html">Informações</a><a href="../Vetus-Gestao-de-Acesso/informações/sobre.html">Sobre</a><a href="../Vetus-Gestao-de-Acesso/informações/contato.html">Contato</a><a href="../Vetus-Gestao-de-Acesso/informações/termos-de-uso.html">Termos de Uso</a><a href="../Vetus-Gestao-de-Acesso/informações/privacidade.html">Privacidade</a><a href="../Vetus-Gestao-de-Acesso/informações/dmca.html">Direitos autorais</a></nav>
+        <div class="vetus-footer-signature" aria-label="Criador da Vétus"><span>Wender Messias</span><small>Criador da Vétus Gestão de Acesso</small></div>
+        
+      </div>
+    </footer>
   </body>
 </html>

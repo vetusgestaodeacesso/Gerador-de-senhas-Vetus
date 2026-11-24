@@ -566,6 +566,20 @@ input[type="range"]:focus-visible {
 
 .password-box {
   position: relative;
+  min-width: 0;
+}
+
+.password-result-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+}
+
+.copy-button {
+  min-height: 50px;
+  padding-inline: 13px;
+  white-space: nowrap;
 }
 
 .password-box input {
@@ -683,7 +697,7 @@ input[type="range"]:focus-visible {
 
 .result-actions {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
   gap: 9px;
   margin-top: 21px;
 }
@@ -841,6 +855,11 @@ input[type="range"]:focus-visible {
 
   .character-options {
     grid-template-columns: 1fr;
+  }
+
+  .copy-button {
+    padding-inline: 10px;
+    font-size: 12px;
   }
 
   .option-card {
