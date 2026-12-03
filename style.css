@@ -47,6 +47,20 @@ button {
   margin: 0 auto;
 }
 
+.security-notice {
+  max-width: 760px;
+  margin: 18px auto 0;
+  padding: 12px 16px;
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  background: var(--gold-pale);
+  color: var(--vetus-navy);
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.55;
+  text-align: center;
+}
+
 .site-header {
   display: flex;
   min-height: 112px;
@@ -749,6 +763,7 @@ input[type="range"]:focus-visible {
   align-items: flex-start;
   gap: 13px;
   margin-top: 22px;
+  min-width: 0;
   padding: 19px 21px;
   border: 1px solid rgba(212, 175, 55, 0.32);
   border-radius: 14px;
@@ -763,15 +778,66 @@ input[type="range"]:focus-visible {
 .guidance-card h2 {
   margin: 1px 0 5px;
   color: var(--vetus-navy);
-  font-size: 13px;
+  font-size: 14px;
+  line-height: 1.5;
 }
 
 .guidance-card p {
   max-width: 860px;
   margin: 0;
   color: #58657a;
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.65;
+}
+
+.guidance-copy {
+  min-width: 0;
+}
+
+.guidance-card a {
+  color: var(--vetus-navy);
+  font-weight: 700;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.guidance-card a:hover {
+  color: #315ea8;
+}
+
+.guidance-card a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.guidance-card .guidance-cta {
+  margin-top: 8px;
+}
+
+.guidance-card .guidance-customer {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.password-tips-link {
+  margin: 16px 0 0;
+  text-align: center;
+}
+
+.password-tips-link a {
+  color: #f1d675;
+  font-size: 14px;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.password-tips-link a:hover {
+  color: #fff;
+}
+
+.password-tips-link a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
 }
 
 .site-footer {
